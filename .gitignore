@@ -1,0 +1,13 @@
+# Credentials and sessions
+.env
+garmin_session*
+
+# Exported health data: never commit it
+out/
+*.fit
+*.zip
+
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
